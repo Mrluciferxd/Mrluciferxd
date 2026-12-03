@@ -4,13 +4,19 @@
 
 <br/>
 
-<img src="./assets/h-about.svg" width="100%" alt="01 / about me" />
+<img src="./assets/h-acceleret.svg" width="100%" alt="01 / currently building" />
+
+<a href="https://acceleret.com"><img src="./assets/acceleret.svg" width="100%" alt="Co-founder @ Acceleret — Every system. One direction. Software built around how your business works: CRM, ERP, apps, AI and automation." /></a>
+
+<br/><br/>
+
+<img src="./assets/h-about.svg" width="100%" alt="02 / about me" />
 
 <img src="./assets/terminal.svg" width="100%" alt="whoami: full-stack engineer working across travel, hospitality, edtech, OTT streaming, ERP, CRM and events" />
 
 <br/><br/>
 
-<img src="./assets/h-builds.svg" width="100%" alt="02 / featured builds" />
+<img src="./assets/h-builds.svg" width="100%" alt="03 / featured builds" />
 
 <table>
   <tr>
@@ -27,7 +33,7 @@
 
 <br/><br/>
 
-<img src="./assets/h-stack.svg" width="100%" alt="03 / toolbox" />
+<img src="./assets/h-stack.svg" width="100%" alt="04 / toolbox" />
 
 <br/><br/>
 
@@ -37,7 +43,7 @@
 
 <br/><br/>
 
-<img src="./assets/h-activity.svg" width="100%" alt="04 / activity" />
+<img src="./assets/h-activity.svg" width="100%" alt="05 / activity" />
 
 <br/><br/>
 

@@ -58,8 +58,8 @@
     <!-- 5 -->
     <g class="ln" style="animation-delay:5.3s">
       <text x="40" y="422"><tspan class="p">➜ ~ </tspan><tspan class="c">echo $STATUS</tspan></text>
-      <text x="248" y="422" fill="#4ade80">open to freelance &amp; product collaborations</text>
-      <rect x="728" y="404" width="11" height="22" fill="#ff6a3d" class="cur"/>
+      <text x="248" y="422" fill="#4ade80">building <tspan fill="#7c9cff" font-weight="700">Acceleret</tspan> · open to collaborations</text>
+      <rect x="754" y="404" width="11" height="22" fill="#ff6a3d" class="cur"/>
     </g>
 
     <rect x="1" y="1" width="1198" height="468" rx="17" fill="none" stroke="#ff6a3d" stroke-opacity=".22"/>

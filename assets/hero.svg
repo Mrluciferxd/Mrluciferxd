@@ -119,8 +119,8 @@
       <text x="198" y="392" text-anchor="middle" fill="#ffb08a">2.8k+ contributions / yr</text>
       <rect x="328" y="370" width="270" height="34" rx="17" fill="#e11d48" fill-opacity=".12" stroke="#e11d48" stroke-opacity=".5"/>
       <text x="463" y="392" text-anchor="middle" fill="#fda4af">Next.js · NestJS · Postgres</text>
-      <rect x="610" y="370" width="170" height="34" rx="17" fill="#fbbf24" fill-opacity=".10" stroke="#fbbf24" stroke-opacity=".45"/>
-      <text x="695" y="392" text-anchor="middle" fill="#fde68a">open to collabs</text>
+      <rect x="610" y="370" width="236" height="34" rx="17" fill="#3b6bff" fill-opacity=".16" stroke="#4d7cff" stroke-opacity=".6"/>
+      <text x="728" y="392" text-anchor="middle" fill="#b9caff">co-founder @ Acceleret</text>
     </g>
 
     <!-- emblem: light-bringer orb with orbiting domains -->
