@@ -96,7 +96,7 @@
     </g>
 
     <!-- intro -->
-    <text class="mono in d1" x="80" y="128" font-size="20" fill="#ff8a5c">// hello world, i'm</text>
+    <text class="mono in d1" x="80" y="128" font-size="20" fill="#ff8a5c">// hello world, i'm <tspan fill="#f6f2ec" font-weight="700">Abhishek Mishra</tspan>, a.k.a.</text>
     <g class="sans in d2" font-size="92" font-weight="800" letter-spacing="3">
       <text x="76" y="218" fill="url(#title)">MRLUCIFERXD</text>
       <text x="76" y="218" fill="url(#shine)" opacity=".55">MRLUCIFERXD</text>

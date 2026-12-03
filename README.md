@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Mrluciferxd — full-stack engineer building the software businesses actually run on" />
+<img src="./assets/hero.svg" width="100%" alt="Abhishek Mishra (Mrluciferxd) — full-stack engineer building the software businesses actually run on" />
 
 <br/>
 
