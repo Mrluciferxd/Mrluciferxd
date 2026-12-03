@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a1014"/>
+      <stop offset="1" stop-color="#14101a"/>
+    </linearGradient>
+    <radialGradient id="g" cx="1" cy="0" r=".8">
+      <stop offset="0" stop-color="#ff4d1a" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ff4d1a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="w"><rect x="0" y="0" width="1200" height="470" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { white-space: pre; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 19px; }
+    .p { fill: #ff6a3d; font-weight: 700; }
+    .c { fill: #f4f1ec; }
+    .o { fill: #a8a3b3; }
+    .hl { fill: #ffd27a; }
+    .ln { opacity: 0; animation: show .01s linear forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#w)">
+    <rect width="1200" height="470" fill="#0b0b10"/>
+    <rect width="1200" height="470" fill="url(#g)"/>
+    <rect width="1200" height="46" fill="url(#tb)"/>
+    <circle cx="28" cy="23" r="7" fill="#ff5f57"/>
+    <circle cx="52" cy="23" r="7" fill="#febc2e"/>
+    <circle cx="76" cy="23" r="7" fill="#28c840"/>
+    <text x="600" y="29" text-anchor="middle" style="font-size:14px" fill="#7a7486">lucifer@light-bringer: ~ — zsh</text>
+
+    <!-- 1 -->
+    <g>
+      <clipPath id="c1"><rect x="40" y="70" height="34" width="0"><animate attributeName="width" from="0" to="260" begin=".4s" dur=".7s" fill="freeze"/></rect></clipPath>
+      <text x="40" y="94" clip-path="url(#c1)"><tspan class="p">➜ ~ </tspan><tspan class="c">whoami</tspan></text>
+      <text x="40" y="128" class="o ln" style="animation-delay:1.2s">Full-stack engineer. I turn messy business workflows into fast, clean, <tspan class="hl">verified</tspan> software.</text>
+    </g>
+    <!-- 2 -->
+    <g>
+      <clipPath id="c2"><rect x="40" y="152" height="34" width="0"><animate attributeName="width" from="0" to="300" begin="1.6s" dur=".7s" fill="freeze"/></rect></clipPath>
+      <text x="40" y="176" clip-path="url(#c2)"><tspan class="p">➜ ~ </tspan><tspan class="c">cat stack.txt</tspan></text>
+      <text x="40" y="210" class="o ln" style="animation-delay:2.4s"><tspan fill="#60a5fa">TypeScript</tspan> · <tspan fill="#f4f1ec">Next.js</tspan> · <tspan fill="#67e8f9">React</tspan> · <tspan fill="#f87171">NestJS</tspan> · <tspan fill="#86efac">Node</tspan> · <tspan fill="#93c5fd">PostgreSQL</tspan> · <tspan fill="#c4b5fd">Prisma</tspan> · <tspan fill="#bef264">Drizzle</tspan> · <tspan fill="#5eead4">Tailwind</tspan> · <tspan fill="#fdba74">AWS S3</tspan></text>
+    </g>
+    <!-- 3 -->
+    <g>
+      <clipPath id="c3"><rect x="40" y="234" height="34" width="0"><animate attributeName="width" from="0" to="320" begin="2.8s" dur=".7s" fill="freeze"/></rect></clipPath>
+      <text x="40" y="258" clip-path="url(#c3)"><tspan class="p">➜ ~ </tspan><tspan class="c">ls ./industries</tspan></text>
+      <text x="40" y="292" class="ln" style="animation-delay:3.6s"><tspan fill="#ffd27a">travel/</tspan>   <tspan fill="#ff8a5c">hospitality/</tspan>   <tspan fill="#fb7185">edtech/</tspan>   <tspan fill="#f472b6">ott-streaming/</tspan>   <tspan fill="#fbbf24">erp/</tspan>   <tspan fill="#fca5a5">crm/</tspan>   <tspan fill="#fdba74">events/</tspan></text>
+    </g>
+    <!-- 4 -->
+    <g>
+      <clipPath id="c4"><rect x="40" y="316" height="34" width="0"><animate attributeName="width" from="0" to="340" begin="4s" dur=".7s" fill="freeze"/></rect></clipPath>
+      <text x="40" y="340" clip-path="url(#c4)"><tspan class="p">➜ ~ </tspan><tspan class="c">cat philosophy.md</tspan></text>
+      <text x="40" y="374" class="o ln" style="animation-delay:4.8s">"Check it against the real thing. Ship it. <tspan class="hl">Then make it beautiful.</tspan>"</text>
+    </g>
+    <!-- 5 -->
+    <g class="ln" style="animation-delay:5.3s">
+      <text x="40" y="422"><tspan class="p">➜ ~ </tspan><tspan class="c">echo $STATUS</tspan></text>
+      <text x="248" y="422" fill="#4ade80">open to freelance &amp; product collaborations</text>
+      <rect x="728" y="404" width="11" height="22" fill="#ff6a3d" class="cur"/>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="468" rx="17" fill="none" stroke="#ff6a3d" stroke-opacity=".22"/>
+  </g>
+</svg>
